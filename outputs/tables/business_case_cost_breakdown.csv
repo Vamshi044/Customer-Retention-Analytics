@@ -1,0 +1,6 @@
+category,item,basis,cost
+One-off,Analytics and workflow build,320 hours x $75/hour blended rate,24000.0
+One-off,Tooling and CRM integration,Licence and integration work to surface the save list in the CRM,8000.0
+One-off,Training and change management,"Agent training, playbook, and process rollout",6000.0
+Variable,Retention agent time,"1,321 contacts x 15 min x $30/hour = $8 each",9907.5
+Variable,Retention incentives,"1,321 contacts x $50 one-off credit, charged on EVERY contact (conservative: assumes the incentive is paid even when the customer still leaves)",66050.0

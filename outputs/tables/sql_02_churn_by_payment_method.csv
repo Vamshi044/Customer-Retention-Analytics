@@ -1,0 +1,4 @@
+payment_method,customers,churned,churn_rate_pct,churn_index,avg_tenure_months
+Mailed Check,343,142,41.4,1.46,21.3
+Bank Withdrawal,3728,1329,35.65,1.26,34.0
+Credit Card,2518,398,15.81,0.56,37.1

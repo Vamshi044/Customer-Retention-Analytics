@@ -1,0 +1,13 @@
+contract,tenure_group,active_customers,active_mrr,active_annual_revenue,pct_of_active_revenue,avg_annual_revenue
+Two Year,49-72 months,1258,114067.46,1368809.52,26.2,1088.08
+Month-to-Month,0-12 months,889,62464.22,749570.64,14.35,843.16
+One Year,49-72 months,561,57169.61,686035.32,13.13,1222.88
+Month-to-Month,25-48 months,451,41151.21,493814.52,9.45,1094.93
+One Year,25-48 months,491,40925.85,491110.2,9.4,1000.22
+Month-to-Month,13-24 months,408,34831.79,417981.48,8.0,1024.46
+Two Year,25-48 months,327,23656.12,283873.44,5.43,868.11
+Month-to-Month,49-72 months,207,21712.89,260554.68,4.99,1258.72
+One Year,13-24 months,199,14221.65,170659.8,3.27,857.59
+Two Year,0-12 months,127,8658.14,103897.68,1.99,818.09
+Two Year,13-24 months,123,8271.94,99263.28,1.9,807.02
+One Year,0-12 months,133,8268.53,99222.36,1.9,746.03

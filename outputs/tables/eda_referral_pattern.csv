@@ -1,0 +1,5 @@
+referral_group,customers,churn_rate,avg_tenure
+No referrals,3448,0.3611,26.6726
+1-2 referrals,1300,0.41,38.27
+3-6 referrals,949,0.0832,45.3709
+7+ referrals,892,0.0135,47.6951

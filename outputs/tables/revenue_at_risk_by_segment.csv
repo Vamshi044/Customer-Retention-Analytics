@@ -1,0 +1,5 @@
+risk_value_segment,customers,active_annual_revenue,expected_revenue_at_risk,avg_churn_probability,avg_annual_revenue,pct_of_customers,pct_of_total_risk
+High Risk / High Value,428,579042.48,399843.59,0.69,1352.9,8.27,41.3
+High Risk / Low Value,235,166286.04,110090.59,0.65,707.6,4.54,11.37
+Low Risk / High Value,2160,3014145.6,315106.7,0.11,1395.44,41.75,32.55
+Low Risk / Low Value,2351,1465318.8,143064.48,0.1,623.27,45.44,14.78

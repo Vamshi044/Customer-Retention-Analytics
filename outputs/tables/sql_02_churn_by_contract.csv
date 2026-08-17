@@ -1,0 +1,4 @@
+contract,customers,churned,churn_rate_pct,overall_churn_rate_pct,churn_index,annualised_revenue_lost
+Month-to-Month,3202,1655,51.69,28.37,1.82,1907283.48
+One Year,1526,166,10.88,28.37,0.38,216940.8
+Two Year,1861,48,2.58,28.37,0.09,64738.08

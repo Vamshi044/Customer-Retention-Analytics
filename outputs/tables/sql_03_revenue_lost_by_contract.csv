@@ -1,0 +1,4 @@
+contract,churned_customers,annualised_revenue_lost,pct_of_lost_revenue,active_annual_revenue,lost_to_held_ratio_pct
+Month-to-Month,1655,1907283.48,87.13,1921921.32,99.24
+One Year,166,216940.8,9.91,1447027.68,14.99
+Two Year,48,64738.08,2.96,1855843.92,3.49

@@ -1,0 +1,18 @@
+# Customer Retention Analytics & Revenue Intelligence
+#
+# Deliberately minimal, and verified against the actual imports in src/ and sql/ rather than
+# copied from a template. The analysis needs a dataframe library, a model that reports
+# inference, and a plotting library - nothing more. SQLite ships with the Python standard
+# library, so the SQL layer needs no database server and no driver.
+#
+# Versions are those the published results were produced with.
+#   pip install -r requirements.txt
+
+pandas==2.3.3
+numpy==2.4.0
+scikit-learn==1.8.0      # train/test split, cross-validation, evaluation metrics
+statsmodels==0.14.6      # unpenalised logistic regression with standard errors and p-values
+matplotlib==3.10.8       # all figures; used headless via the Agg backend
+
+# Testing only - not required to run the analysis
+pytest>=8.0

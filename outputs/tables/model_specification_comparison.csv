@@ -1,0 +1,3 @@
+specification,n_features,cv_roc_auc,married_yes_odds_ratio,married_yes_p_value,married_yes_interpretation
+A: num_referrals as a linear term (rejected),32,0.91167,4.83,9.7e-44,implausible - absorbs the misfit of the linear referral term
+B: referral_group banded (chosen),34,0.91146,1.543,0.0771,no significant independent association once referrals are banded

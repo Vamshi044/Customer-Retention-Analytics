@@ -1,0 +1,5 @@
+internet_type,customers,churned,churn_rate_pct,churn_index,avg_mrr,annualised_revenue_lost
+Fiber Optic,2934,1236,42.13,1.49,117.6,1683211.56
+Cable,774,213,27.52,0.97,79.91,208856.16
+DSL,1537,307,19.97,0.7,77.24,235239.48
+No internet service,1344,113,8.41,0.3,46.4,61655.16

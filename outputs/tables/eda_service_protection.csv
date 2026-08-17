@@ -1,0 +1,7 @@
+service,subscribers,subscriber_churn_rate,non_subscriber_churn_rate,gap_pp
+Online Security,1973,0.1495,0.4465,-29.6997
+Premium Tech Support,1997,0.1552,0.4452,-28.9964
+Online Backup,2375,0.2202,0.4296,-20.9406
+Device Protection,2390,0.228,0.4242,-19.6135
+Streaming Movies,2683,0.3049,0.3661,-6.1238
+Streaming Tv,2658,0.3062,0.3641,-5.7883

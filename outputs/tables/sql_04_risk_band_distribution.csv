@@ -1,0 +1,6 @@
+risk_band,customers,pct_of_active_base,avg_churn_probability,active_annual_revenue,expected_revenue_at_risk
+Very low (0-20%),3588,69.35,0.0405,3567203.76,152596.63
+Low (20-40%),680,13.14,0.2947,671701.2,196954.49
+Medium (40-60%),450,8.7,0.4946,457000.56,227005.19
+High (60-80%),339,6.55,0.6968,385626.12,268988.02
+Very high (80-100%),117,2.26,0.8545,143261.28,122561.03

@@ -1,0 +1,35 @@
+feature,comparison,odds_ratio_scaled,or_scaled_ci_low,or_scaled_ci_high,p_value,significant_at_05,direction,pct_change_in_odds,feature_type
+referral_group_7+_referrals,'7+ referrals' vs 'No referrals',0.0459,0.0216,0.0976,1.17e-15,True,Reduces churn odds,-95.4,categorical
+contract_Two_Year,'Two Year' vs 'Month-to-Month',0.0749,0.0525,0.107,3.13e-46,True,Reduces churn odds,-92.5,categorical
+contract_One_Year,'One Year' vs 'Month-to-Month',0.2571,0.2054,0.3217,1.8e-32,True,Reduces churn odds,-74.3,categorical
+offer_Offer_A,'Offer A' vs 'None',3.2492,1.9935,5.2957,2.27e-06,True,Increases churn odds,224.9,categorical
+referral_group_3_6_referrals,'3 6 referrals' vs 'No referrals',0.3097,0.1806,0.5313,2.07e-05,True,Reduces churn odds,-69.0,categorical
+payment_method_Mailed_Check,'Mailed Check' vs 'Credit Card',2.5345,1.823,3.5237,3.17e-08,True,Increases churn odds,153.4,categorical
+offer_Offer_D,'Offer D' vs 'None',0.4322,0.3381,0.5526,2.22e-11,True,Reduces churn odds,-56.8,categorical
+referral_group_1_2_referrals,'1 2 referrals' vs 'No referrals',2.0653,1.2641,3.3743,0.00378,True,Increases churn odds,106.5,categorical
+num_dependents,per additional dependent,0.5294,0.4676,0.5994,1.0699999999999998e-23,True,Reduces churn odds,-47.1,numeric
+offer_Offer_E,'Offer E' vs 'None',1.6748,1.3067,2.1467,4.67e-05,True,Increases churn odds,67.5,categorical
+tenure_months,per additional 12 months of tenure,0.6237,0.5785,0.6724,8.78e-35,True,Reduces churn odds,-37.6,numeric
+phone_service_Yes,'Yes' vs 'No',0.6406,0.4461,0.9197,0.0158,True,Reduces churn odds,-35.9,categorical
+premium_tech_support_Yes,'Yes' vs 'No',0.6466,0.532,0.786,1.19e-05,True,Reduces churn odds,-35.3,categorical
+married_Yes,'Yes' vs 'No',1.543,0.9539,2.496,0.0771,False,Increases churn odds,54.3,categorical
+online_security_Yes,'Yes' vs 'No',0.6617,0.5461,0.8019,2.53e-05,True,Reduces churn odds,-33.8,categorical
+offer_Offer_C,'Offer C' vs 'None',0.6631,0.4864,0.904,0.00937,True,Reduces churn odds,-33.7,categorical
+internet_type_Fiber_Optic,'Fiber Optic' vs 'DSL',1.4453,1.0854,1.9244,0.0117,True,Increases churn odds,44.5,categorical
+internet_type_No_internet_service,'No internet service' vs 'DSL',0.692,0.4458,1.0744,0.101,False,Reduces churn odds,-30.8,categorical
+payment_method_Bank_Withdrawal,'Bank Withdrawal' vs 'Credit Card',1.4428,1.2136,1.7154,3.29e-05,True,Increases churn odds,44.3,categorical
+internet_type_Cable,'Cable' vs 'DSL',1.3657,1.0421,1.7899,0.0239,True,Increases churn odds,36.6,categorical
+paperless_billing_Yes,'Yes' vs 'No',1.2945,1.0915,1.5352,0.00302,True,Increases churn odds,29.4,categorical
+streaming_tv_Yes,'Yes' vs 'No',1.2889,1.0566,1.5723,0.0123,True,Increases churn odds,28.9,categorical
+multiple_lines_Yes,'Yes' vs 'No',1.2324,1.0233,1.4842,0.0276,True,Increases churn odds,23.2,categorical
+streaming_music_Yes,'Yes' vs 'No',1.1852,0.8829,1.591,0.258,False,Increases churn odds,18.5,categorical
+online_backup_Yes,'Yes' vs 'No',0.8445,0.7051,1.0114,0.0663,False,Reduces churn odds,-15.6,categorical
+age,per additional 10 years of age,1.1553,1.0897,1.2249,1.32e-06,True,Increases churn odds,15.5,numeric
+monthly_charge,per additional $10 monthly charge,1.1419,1.0592,1.2312,0.000545,True,Increases churn odds,14.2,numeric
+unlimited_data_Yes,'Yes' vs 'No',0.9331,0.7461,1.1671,0.544,False,Reduces churn odds,-6.7,categorical
+streaming_movies_Yes,'Yes' vs 'No',1.0344,0.759,1.4099,0.83,False,No material effect,3.4,categorical
+device_protection_Yes,'Yes' vs 'No',0.979,0.8146,1.1765,0.821,False,No material effect,-2.1,categorical
+avg_monthly_gb,per additional 10 GB monthly download,1.02,0.9693,1.0734,0.446,False,No material effect,2.0,numeric
+offer_Offer_B,'Offer B' vs 'None',0.9903,0.7261,1.3506,0.951,False,No material effect,-1.0,categorical
+avg_monthly_long_distance,per additional $10 long-distance spend,0.9928,0.9391,1.0495,0.798,False,No material effect,-0.7,numeric
+gender_Female,'Female' vs 'Male',1.0001,0.861,1.1616,0.999,False,No material effect,0.0,categorical

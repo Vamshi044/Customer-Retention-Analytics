@@ -1,0 +1,4 @@
+payment_method,customers,pct_of_base,paperless_customers,avg_tenure_months,avg_mrr
+Bank Withdrawal,3909,55.5,2633,32.5,95.8
+Credit Card,2749,39.03,1358,34.1,78.77
+Mailed Check,385,5.47,180,19.1,69.59

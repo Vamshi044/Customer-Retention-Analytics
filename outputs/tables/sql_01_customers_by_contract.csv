@@ -1,0 +1,4 @@
+contract,customers,pct_of_base,avg_tenure_months,avg_mrr,active_annual_revenue,pct_of_active_revenue
+Month-to-Month,3610,51.26,17.4,88.39,1921921.32,36.78
+Two Year,1883,26.74,53.9,85.0,1855843.92,35.52
+One Year,1550,22.01,41.3,89.46,1447027.68,27.7

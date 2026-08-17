@@ -1,0 +1,5 @@
+tenure_group,customers,churned,churn_rate_pct,pct_of_all_churn,annualised_revenue_lost
+0-12 months,1732,1037,59.87,55.48,1113180.24
+13-24 months,1024,294,28.71,15.73,352636.92
+25-48 months,1594,325,20.39,17.39,419584.56
+49-72 months,2239,213,9.51,11.4,303560.64

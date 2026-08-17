@@ -1,0 +1,16 @@
+churn_category,churn_reason,churned_customers,pct_of_churn,annualised_revenue_lost,avg_tenure_months
+Competitor,Competitor had better devices,313,16.75,376740.0,16.2
+Competitor,Competitor made better offer,311,16.64,372105.24,16.5
+Attitude,Attitude of support person,220,11.77,245712.84,17.3
+Other,Don't know,130,6.96,150547.8,18.4
+Competitor,Competitor offered more data,117,6.26,144408.96,23.2
+Competitor,Competitor offered higher download speeds,100,5.35,121569.84,20.4
+Attitude,Attitude of service provider,94,5.03,108730.44,17.4
+Price,Price too high,78,4.17,91716.6,20.7
+Dissatisfaction,Product dissatisfaction,77,4.12,93077.4,23.8
+Dissatisfaction,Network reliability,72,3.85,83394.12,17.1
+Price,Long distance charges,64,3.42,59765.04,15.6
+Dissatisfaction,Service dissatisfaction,63,3.37,73069.08,18.2
+Other,Moved,46,2.46,56227.44,19.0
+Price,Extra data charges,39,2.09,48518.04,23.1
+Dissatisfaction,Limited range of services,37,1.98,40975.8,12.5

@@ -1,0 +1,7 @@
+offer,customers,churned,churn_rate_pct,avg_tenure_months,avg_mrr,active_annual_revenue
+Offer E,630,426,67.62,4.3,82.11,176998.32
+None,3598,1051,29.21,33.9,88.88,2594076.36
+Offer D,602,161,26.74,16.0,81.75,399894.12
+Offer C,415,95,22.89,30.8,89.22,321004.2
+Offer B,824,101,12.26,53.4,94.75,802244.76
+Offer A,520,35,6.73,70.0,100.24,572253.84

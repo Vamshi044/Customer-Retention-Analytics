@@ -1,0 +1,13 @@
+contract,tenure_group,customers_on_list,pct_of_list,avg_churn_probability,expected_retained_revenue
+Month-to-Month,0-12 months,526,39.82,0.6134,85237.52
+Month-to-Month,13-24 months,215,16.28,0.5166,34051.51
+Month-to-Month,25-48 months,219,16.58,0.4608,33407.34
+Month-to-Month,49-72 months,100,7.57,0.4029,14357.78
+One Year,25-48 months,73,5.53,0.3131,8142.06
+One Year,49-72 months,76,5.75,0.2781,8130.56
+One Year,0-12 months,27,2.04,0.4964,3675.16
+One Year,13-24 months,29,2.2,0.3552,3545.45
+Two Year,0-12 months,25,1.89,0.3318,2640.7
+Two Year,49-72 months,16,1.21,0.2283,1456.9
+Two Year,25-48 months,8,0.61,0.2396,703.94
+Two Year,13-24 months,7,0.53,0.2423,604.21

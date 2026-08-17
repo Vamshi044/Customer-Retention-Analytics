@@ -1,0 +1,5 @@
+internet_type,customers,pct_of_base,avg_mrr,avg_monthly_gb,avg_addon_services,active_annual_revenue
+Fiber Optic,3035,43.09,117.07,25.0,2.56,2580472.2
+DSL,1652,23.46,76.57,27.5,2.65,1282586.28
+No internet service,1526,21.67,46.05,0.0,0.0,781526.88
+Cable,830,11.78,79.22,27.9,2.66,580207.56

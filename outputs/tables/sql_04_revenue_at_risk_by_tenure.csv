@@ -1,0 +1,5 @@
+tenure_group,active_customers,high_risk_customers,avg_churn_probability,active_annual_revenue,expected_revenue_at_risk,pct_of_total_risk
+0-12 months,1149,421,0.3925,952690.68,418583.2,43.24
+13-24 months,730,116,0.2202,687904.56,180794.04,18.68
+25-48 months,1269,91,0.143,1268798.16,218391.51,22.56
+49-72 months,2026,35,0.0549,2315399.52,150336.61,15.53

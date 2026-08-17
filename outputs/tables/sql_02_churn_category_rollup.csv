@@ -1,0 +1,6 @@
+churn_category,churned_customers,pct_of_churn,annualised_revenue_lost,lifetime_revenue_lost,avg_mrr
+Competitor,841,45.0,1014824.04,1694413.15,100.56
+Dissatisfaction,321,17.17,369857.64,617979.26,96.02
+Attitude,314,16.8,354443.28,579554.13,94.07
+Price,211,11.29,237006.36,438124.14,93.6
+Other,182,9.74,212831.04,354389.14,97.45

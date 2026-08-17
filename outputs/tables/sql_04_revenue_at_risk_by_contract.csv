@@ -1,0 +1,4 @@
+contract,active_customers,high_risk_customers,avg_churn_probability,active_annual_revenue,expected_revenue_at_risk,pct_of_total_risk,risk_pct_of_own_revenue
+Month-to-Month,1955,630,0.3702,1921921.32,753330.1,77.81,39.2
+One Year,1384,30,0.094,1447027.68,153775.19,15.88,10.63
+Two Year,1835,3,0.0275,1855843.92,61000.07,6.3,3.29

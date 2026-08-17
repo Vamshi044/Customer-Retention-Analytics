@@ -1,0 +1,2 @@
+exposed_customers,churned_customers,churn_rate_pct,avg_tenure_churned,avg_tenure_retained,avg_mrr_churned,avg_mrr_retained,annualised_revenue_lost
+6589,1869,28.37,18.0,41.0,97.6,85.92,2188962.36

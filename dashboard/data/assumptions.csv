@@ -1,0 +1,10 @@
+assumption,value,status,note
+Save rate,25%,ASSUMED,Share of contacted at-risk customers retained. Not measurable from this dataset; break-even value is computed in the business case.
+Cost per contact,$58,ASSUMED,15 min agent time at $30/hr plus a $50 incentive charged on every contact.
+Implementation cost,"$38,000",ASSUMED,320 build hours plus tooling and training.
+Outreach capacity,"12,000 contacts/year",ASSUMED,5 agents x 10 contacts/day x 20 days x 12 months.
+Revenue horizon,12 months,ASSUMED,Keeps benefit comparable to ARR and avoids multi-year survival assumptions.
+Risk threshold,0.50,CHOSEN,Operating point for the high-risk flag; the F1-optimal alternative is reported in the model metrics.
+Churn probability,model output,MEASURED,"Out-of-fold logistic regression prediction, calibration validated."
+Annual revenue,monthly recurring revenue x 12,MEASURED,"Monthly charge plus average long-distance spend, from the source data."
+Revenue at risk,churn probability x annual revenue,DERIVED,Forward-looking expected value over the ACTIVE base only.

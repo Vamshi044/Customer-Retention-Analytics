@@ -1,0 +1,16 @@
+contract,tenure_group,internet_type,customers,churned,churn_rate_pct,annualised_revenue_lost,annualised_revenue_still_held
+Month-to-Month,0-12 months,Fiber Optic,753,615,81.67,795962.04,180056.52
+Month-to-Month,0-12 months,Cable,194,129,66.49,118752.84,58586.4
+Month-to-Month,0-12 months,DSL,337,192,56.97,138596.16,121875.72
+Month-to-Month,13-24 months,Fiber Optic,375,202,53.87,270616.44,234246.0
+Month-to-Month,25-48 months,Fiber Optic,447,217,48.55,306178.8,321846.72
+Month-to-Month,0-12 months,No internet service,221,88,39.82,47783.28,71930.04
+Month-to-Month,13-24 months,Cable,70,26,37.14,28216.44,36526.08
+Month-to-Month,49-72 months,Fiber Optic,221,73,33.03,111579.12,214389.72
+Month-to-Month,25-48 months,Cable,81,24,29.63,23012.4,48564.84
+Month-to-Month,13-24 months,DSL,162,42,25.93,32842.92,106312.44
+One Year,49-72 months,Fiber Optic,360,64,17.78,100144.92,446096.52
+One Year,25-48 months,Fiber Optic,170,28,16.47,40964.28,204200.52
+Month-to-Month,25-48 months,DSL,133,21,15.79,13851.96,98124.36
+One Year,25-48 months,Cable,79,11,13.92,12894.24,59493.12
+One Year,13-24 months,DSL,59,7,11.86,6127.56,50793.72

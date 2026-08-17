@@ -1,0 +1,26 @@
+priority_rank,customer_id,churn_probability,annual_revenue,expected_revenue_at_risk,expected_retained_revenue,contract,tenure_months,internet_type,payment_method,referral_group,premium_tech_support,city
+1,5760-IFJOZ,0.9279,1865.4,1730.85,432.71,Month-to-Month,3,Fiber Optic,Mailed Check,No referrals,No,Richgrove
+2,5995-SNNEW,0.9593,1795.92,1722.77,430.69,Month-to-Month,23,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Whittier
+3,6734-GMPVK,0.8857,1799.4,1593.8,398.45,Month-to-Month,5,Fiber Optic,Bank Withdrawal,No referrals,No,Santa Maria
+4,3384-CTMSF,0.8524,1833.48,1562.85,390.71,Month-to-Month,47,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Lincoln
+5,1028-FFNJK,0.8691,1794.24,1559.46,389.87,Month-to-Month,30,Fiber Optic,Bank Withdrawal,1-2 referrals,Yes,Burbank
+6,3001-UNBTL,0.8474,1839.72,1558.94,389.74,Month-to-Month,29,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Burbank
+7,4927-WWOOZ,0.9066,1690.32,1532.4,383.1,Month-to-Month,2,Fiber Optic,Bank Withdrawal,No referrals,No,Pacific Grove
+8,7994-UYIVZ,0.9697,1502.88,1457.32,364.33,Month-to-Month,8,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Miramonte
+9,3096-GKWEB,0.9321,1547.04,1442.03,360.51,Month-to-Month,18,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Bakersfield
+10,3427-GGZZI,0.8895,1613.64,1435.26,358.82,Month-to-Month,19,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Midpines
+11,6969-MVBAI,0.9105,1561.2,1421.49,355.37,Month-to-Month,9,Fiber Optic,Bank Withdrawal,No referrals,No,Davis Creek
+12,8118-TJAFG,0.8461,1661.28,1405.59,351.4,Month-to-Month,9,Fiber Optic,Bank Withdrawal,1-2 referrals,Yes,Gardena
+13,6229-LSCKB,0.9128,1536.24,1402.32,350.58,Month-to-Month,6,Fiber Optic,Bank Withdrawal,No referrals,No,Encino
+14,2789-HQBOU,0.8981,1559.76,1400.74,350.19,Month-to-Month,3,Fiber Optic,Bank Withdrawal,No referrals,No,Bakersfield
+15,3320-VEOYC,0.8734,1598.64,1396.18,349.04,Month-to-Month,14,Fiber Optic,Bank Withdrawal,No referrals,No,Beverly Hills
+16,4298-OYIFC,0.9509,1464.6,1392.76,348.19,Month-to-Month,15,Fiber Optic,Bank Withdrawal,1-2 referrals,Yes,Loyalton
+17,5647-FXOTP,0.8127,1711.32,1390.87,347.72,Month-to-Month,60,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Santa Ysabel
+18,8313-NDOIA,0.8061,1715.28,1382.64,345.66,Month-to-Month,24,Fiber Optic,Bank Withdrawal,No referrals,No,Green Valley Lake
+19,9279-CJEOJ,0.8667,1593.6,1381.13,345.28,Month-to-Month,21,Fiber Optic,Bank Withdrawal,No referrals,No,Anaheim
+20,4060-LDNLU,0.8057,1705.56,1374.12,343.53,Month-to-Month,7,Fiber Optic,Bank Withdrawal,No referrals,No,Diamond Bar
+21,8739-XNIKG,0.8439,1589.88,1341.69,335.42,Month-to-Month,5,Fiber Optic,Bank Withdrawal,No referrals,No,Bakersfield
+22,3644-QXEHN,0.7757,1692.6,1312.98,328.24,Month-to-Month,13,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Smartville
+23,8622-ZLFKO,0.9453,1369.2,1294.32,323.58,Month-to-Month,6,Fiber Optic,Bank Withdrawal,1-2 referrals,No,Fresno
+24,0722-SVSFK,0.7726,1673.04,1292.63,323.16,Month-to-Month,7,Fiber Optic,Bank Withdrawal,No referrals,Yes,Half Moon Bay
+25,8035-PWSEV,0.8474,1501.56,1272.46,318.11,Month-to-Month,6,Fiber Optic,Bank Withdrawal,No referrals,Yes,Hayward

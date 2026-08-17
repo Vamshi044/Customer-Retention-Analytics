@@ -1,0 +1,4 @@
+customer_status,customers,lifetime_revenue_billed,pct_of_lifetime_revenue,avg_lifetime_revenue,annualised_run_rate,avg_tenure_months
+Stayed,4720,17632392.12,82.51,3735.68,4866471.6,41.0
+Churned,1869,3684459.82,17.24,1971.35,2188962.36,18.0
+Joined,454,54279.75,0.25,119.56,358321.32,1.7

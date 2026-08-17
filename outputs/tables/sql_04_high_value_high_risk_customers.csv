@@ -1,0 +1,26 @@
+customer_id,churn_probability,annual_revenue,expected_revenue_at_risk,contract,tenure_months,internet_type,payment_method,addon_services,city,priority_rank
+5760-IFJOZ,0.9279,1865.4,1730.85,Month-to-Month,3,Fiber Optic,Mailed Check,4,Richgrove,1
+5995-SNNEW,0.9593,1795.92,1722.77,Month-to-Month,23,Fiber Optic,Bank Withdrawal,4,Whittier,2
+6734-GMPVK,0.8857,1799.4,1593.8,Month-to-Month,5,Fiber Optic,Bank Withdrawal,4,Santa Maria,3
+3384-CTMSF,0.8524,1833.48,1562.85,Month-to-Month,47,Fiber Optic,Bank Withdrawal,4,Lincoln,4
+1028-FFNJK,0.8691,1794.24,1559.46,Month-to-Month,30,Fiber Optic,Bank Withdrawal,3,Burbank,5
+3001-UNBTL,0.8474,1839.72,1558.94,Month-to-Month,29,Fiber Optic,Bank Withdrawal,3,Burbank,6
+4927-WWOOZ,0.9066,1690.32,1532.4,Month-to-Month,2,Fiber Optic,Bank Withdrawal,2,Pacific Grove,7
+7994-UYIVZ,0.9697,1502.88,1457.32,Month-to-Month,8,Fiber Optic,Bank Withdrawal,1,Miramonte,8
+3096-GKWEB,0.9321,1547.04,1442.03,Month-to-Month,18,Fiber Optic,Bank Withdrawal,2,Bakersfield,9
+3427-GGZZI,0.8895,1613.64,1435.26,Month-to-Month,19,Fiber Optic,Bank Withdrawal,2,Midpines,10
+6969-MVBAI,0.9105,1561.2,1421.49,Month-to-Month,9,Fiber Optic,Bank Withdrawal,2,Davis Creek,11
+8118-TJAFG,0.8461,1661.28,1405.59,Month-to-Month,9,Fiber Optic,Bank Withdrawal,4,Gardena,12
+6229-LSCKB,0.9128,1536.24,1402.32,Month-to-Month,6,Fiber Optic,Bank Withdrawal,1,Encino,13
+2789-HQBOU,0.8981,1559.76,1400.74,Month-to-Month,3,Fiber Optic,Bank Withdrawal,1,Bakersfield,14
+3320-VEOYC,0.8734,1598.64,1396.18,Month-to-Month,14,Fiber Optic,Bank Withdrawal,2,Beverly Hills,15
+4298-OYIFC,0.9509,1464.6,1392.76,Month-to-Month,15,Fiber Optic,Bank Withdrawal,4,Loyalton,16
+5647-FXOTP,0.8127,1711.32,1390.87,Month-to-Month,60,Fiber Optic,Bank Withdrawal,4,Santa Ysabel,17
+8313-NDOIA,0.8061,1715.28,1382.64,Month-to-Month,24,Fiber Optic,Bank Withdrawal,4,Green Valley Lake,18
+9279-CJEOJ,0.8667,1593.6,1381.13,Month-to-Month,21,Fiber Optic,Bank Withdrawal,2,Anaheim,19
+4060-LDNLU,0.8057,1705.56,1374.12,Month-to-Month,7,Fiber Optic,Bank Withdrawal,2,Diamond Bar,20
+8739-XNIKG,0.8439,1589.88,1341.69,Month-to-Month,5,Fiber Optic,Bank Withdrawal,1,Bakersfield,21
+3644-QXEHN,0.7757,1692.6,1312.98,Month-to-Month,13,Fiber Optic,Bank Withdrawal,3,Smartville,22
+8622-ZLFKO,0.9453,1369.2,1294.32,Month-to-Month,6,Fiber Optic,Bank Withdrawal,2,Fresno,23
+0722-SVSFK,0.7726,1673.04,1292.63,Month-to-Month,7,Fiber Optic,Bank Withdrawal,4,Half Moon Bay,24
+8035-PWSEV,0.8474,1501.56,1272.46,Month-to-Month,6,Fiber Optic,Bank Withdrawal,3,Hayward,25

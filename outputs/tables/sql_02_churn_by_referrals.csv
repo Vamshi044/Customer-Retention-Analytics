@@ -1,0 +1,5 @@
+referral_group,customers,churned,churn_rate_pct,avg_tenure_months
+No referrals,3448,1245,36.11,26.7
+1-2 referrals,1300,533,41.0,38.3
+3-6 referrals,949,79,8.32,45.4
+7+ referrals,892,12,1.35,47.7

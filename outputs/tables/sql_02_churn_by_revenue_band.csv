@@ -1,0 +1,5 @@
+revenue_band,customers,churned,churn_rate_pct,band_min_mrr,band_max_mrr,annualised_revenue_lost
+Q1 lowest spend,1578,275,17.43,19.43,56.52,129250.8
+Q2,1587,409,25.77,56.53,92.98,385217.04
+Q3,1685,606,35.96,93.01,116.27,765108.48
+Q4 highest spend,1739,579,33.29,116.28,164.97,909386.04

@@ -1,0 +1,5 @@
+tenure_group,churned_customers,avg_annual_revenue_churned,annualised_revenue_lost,pct_of_lost_revenue,active_annual_revenue
+0-12 months,1037,1073.46,1113180.24,50.85,952690.68
+13-24 months,294,1199.45,352636.92,16.11,687904.56
+25-48 months,325,1291.03,419584.56,19.17,1268798.16
+49-72 months,213,1425.17,303560.64,13.87,2315399.52

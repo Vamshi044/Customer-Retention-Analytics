@@ -1,0 +1,36 @@
+feature,coefficient,std_error,p_value,odds_ratio,or_ci_low,or_ci_high,odds_ratio_scaled,comparison
+referral_group_7+_referrals,-3.0809,0.3847,1.17e-15,0.0459,0.0216,0.0976,0.0459,'7+ referrals' vs 'No referrals'
+contract_Two_Year,-2.5911,0.1815,3.13e-46,0.0749,0.0525,0.107,0.0749,'Two Year' vs 'Month-to-Month'
+contract_One_Year,-1.3584,0.1145,1.8e-32,0.2571,0.2054,0.3217,0.2571,'One Year' vs 'Month-to-Month'
+offer_Offer_A,1.1784,0.2492,2.27e-06,3.2492,1.9935,5.2957,3.2492,'Offer A' vs 'None'
+referral_group_3_6_referrals,-1.172,0.2753,2.07e-05,0.3097,0.1806,0.5313,0.3097,'3 6 referrals' vs 'No referrals'
+payment_method_Mailed_Check,0.93,0.1681,3.17e-08,2.5345,1.823,3.5237,2.5345,'Mailed Check' vs 'Credit Card'
+offer_Offer_D,-0.8388,0.1254,2.22e-11,0.4322,0.3381,0.5526,0.4322,'Offer D' vs 'None'
+referral_group_1_2_referrals,0.7253,0.2505,0.00378,2.0653,1.2641,3.3743,2.0653,'1 2 referrals' vs 'No referrals'
+num_dependents,-0.636,0.0634,1.07e-23,0.5294,0.4676,0.5994,0.5294,per additional dependent
+offer_Offer_E,0.5157,0.1267,4.67e-05,1.6748,1.3067,2.1467,1.6748,'Offer E' vs 'None'
+tenure_months,-0.0393,0.0032,8.78e-35,0.9614,0.9554,0.9675,0.6237,per additional 12 months of tenure
+phone_service_Yes,-0.4454,0.1845,0.0158,0.6406,0.4461,0.9197,0.6406,'Yes' vs 'No'
+premium_tech_support_Yes,-0.436,0.0996,1.19e-05,0.6466,0.532,0.786,0.6466,'Yes' vs 'No'
+married_Yes,0.4337,0.2454,0.0771,1.543,0.9539,2.496,1.543,'Yes' vs 'No'
+online_security_Yes,-0.4129,0.098,2.53e-05,0.6617,0.5461,0.8019,0.6617,'Yes' vs 'No'
+offer_Offer_C,-0.4108,0.1581,0.00937,0.6631,0.4864,0.904,0.6631,'Offer C' vs 'None'
+internet_type_Fiber_Optic,0.3683,0.1461,0.0117,1.4453,1.0854,1.9244,1.4453,'Fiber Optic' vs 'DSL'
+internet_type_No_internet_service,-0.3681,0.2244,0.101,0.692,0.4458,1.0744,0.692,'No internet service' vs 'DSL'
+payment_method_Bank_Withdrawal,0.3666,0.0883,3.29e-05,1.4428,1.2136,1.7154,1.4428,'Bank Withdrawal' vs 'Credit Card'
+internet_type_Cable,0.3117,0.138,0.0239,1.3657,1.0421,1.7899,1.3657,'Cable' vs 'DSL'
+paperless_billing_Yes,0.2581,0.087,0.00302,1.2945,1.0915,1.5352,1.2945,'Yes' vs 'No'
+streaming_tv_Yes,0.2538,0.1014,0.0123,1.2889,1.0566,1.5723,1.2889,'Yes' vs 'No'
+multiple_lines_Yes,0.2089,0.0949,0.0276,1.2324,1.0233,1.4842,1.2324,'Yes' vs 'No'
+streaming_music_Yes,0.1699,0.1502,0.258,1.1852,0.8829,1.591,1.1852,'Yes' vs 'No'
+online_backup_Yes,-0.169,0.092,0.0663,0.8445,0.7051,1.0114,0.8445,'Yes' vs 'No'
+age,0.0144,0.003,1.32e-06,1.0145,1.0086,1.0205,1.1553,per additional 10 years of age
+monthly_charge,0.0133,0.0038,0.000545,1.0134,1.0058,1.021,1.1419,per additional $10 monthly charge
+unlimited_data_Yes,-0.0692,0.1142,0.544,0.9331,0.7461,1.1671,0.9331,'Yes' vs 'No'
+streaming_movies_Yes,0.0338,0.158,0.83,1.0344,0.759,1.4099,1.0344,'Yes' vs 'No'
+device_protection_Yes,-0.0212,0.0938,0.821,0.979,0.8146,1.1765,0.979,'Yes' vs 'No'
+avg_monthly_gb,0.002,0.0026,0.446,1.002,0.9969,1.0071,1.02,per additional 10 GB monthly download
+offer_Offer_B,-0.0098,0.1583,0.951,0.9903,0.7261,1.3506,0.9903,'Offer B' vs 'None'
+avg_monthly_long_distance,-0.0007,0.0028,0.798,0.9993,0.9937,1.0048,0.9928,per additional $10 long-distance spend
+gender_Female,0.0001,0.0764,0.999,1.0001,0.861,1.1616,1.0001,'Female' vs 'Male'
+const,-0.8522,0.2832,0.00262,,,,,intercept

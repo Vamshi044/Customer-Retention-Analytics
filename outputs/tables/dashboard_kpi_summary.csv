@@ -1,0 +1,21 @@
+kpi,value,format
+Total customers,7043.0,count
+Active customers,5174.0,count
+Churned customers,1869.0,count
+Churn rate,0.2653698707936959,percent
+Active annual revenue,5224792.92,currency
+Expected revenue at risk,968105.36,currency
+Revenue at risk % of base,0.1853,percent
+Revenue already lost (annualised),2188962.36,currency
+High-risk customers,663.0,count
+High-risk share of risk,0.5267,percent
+High risk / high value customers,428.0,count
+High risk / high value revenue at risk,399843.59,currency
+Save list size,1321.0,count
+Expected retained revenue,195953.13,currency
+Model ROC-AUC,0.9083,decimal
+Model recall at 0.50,0.6952,percent
+Model precision at 0.50,0.7065,percent
+Programme net benefit,81995.77,currency
+Programme payback (months),3.8,decimal
+Break-even save rate,0.1362,percent

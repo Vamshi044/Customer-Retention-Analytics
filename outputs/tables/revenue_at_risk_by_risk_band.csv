@@ -1,0 +1,6 @@
+risk_band,customers,active_annual_revenue,expected_revenue_at_risk
+High (60-80%),339,385626.12,268988.02
+Low (20-40%),680,671701.2,196954.49
+Medium (40-60%),450,457000.56,227005.19
+Very high (80-100%),117,143261.28,122561.03
+Very low (0-20%),3588,3567203.76,152596.63

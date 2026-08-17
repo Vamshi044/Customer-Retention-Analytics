@@ -1,0 +1,5 @@
+revenue_band,customers,churn_rate
+Q1 lowest spend,1578,0.1743
+Q2,1587,0.2577
+Q3,1685,0.3596
+Q4 highest spend,1739,0.3329

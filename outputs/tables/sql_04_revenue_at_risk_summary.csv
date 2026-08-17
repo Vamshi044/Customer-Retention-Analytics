@@ -1,0 +1,2 @@
+active_customers,active_annual_revenue,expected_revenue_at_risk,risk_pct_of_active_base,high_risk_customers,high_risk_pct_of_base,high_risk_revenue_at_risk,high_risk_share_of_risk,avg_churn_probability
+5174,5224792.92,968105.36,18.53,663,12.81,509934.18,52.67,0.1748

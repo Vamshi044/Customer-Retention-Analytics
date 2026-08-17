@@ -1,0 +1,5 @@
+tenure_group,customers,pct_of_base,avg_mrr,avg_revenue_billed_to_date,avg_referrals,active_annual_revenue
+0-12 months,2186,31.04,78.75,387.91,0.85,952690.68
+13-24 months,1024,14.54,84.68,1560.12,1.56,687904.56
+25-48 months,1594,22.63,88.27,3205.66,2.05,1268798.16
+49-72 months,2239,31.79,97.48,6170.51,3.14,2315399.52

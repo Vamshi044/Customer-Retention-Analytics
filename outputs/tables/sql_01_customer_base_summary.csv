@@ -1,0 +1,2 @@
+total_customers,stayed_customers,joined_customers,churned_customers,churn_rate_pct,churn_rate_exposed_pct,avg_tenure_months,avg_mrr_per_customer,active_mrr,active_annualised_revenue,lifetime_revenue_billed,lifetime_revenue_lost
+7043,4720,454,1869,26.54,28.37,32.4,87.72,435399.41,5224792.92,21371131.69,3684459.82
